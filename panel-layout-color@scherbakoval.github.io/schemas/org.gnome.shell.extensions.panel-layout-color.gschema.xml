@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.panel-layout-color" path="/org/gnome/shell/extensions/panel-layout-color/">
+    <key name="colors" type="a{ss}">
+      <default>{'ru': '#8b1e1e'}</default>
+      <summary>Panel colors per input source</summary>
+      <description>Maps an input source id to a CSS color. Sources not listed keep the theme default.</description>
+    </key>
+  </schema>
+</schemalist>
