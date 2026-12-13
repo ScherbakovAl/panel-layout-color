@@ -2,7 +2,7 @@
   "uuid": "panel-layout-color@scherbakoval.github.io",
   "name": "Panel Layout Color",
   "description": "Colors the top panel depending on the current keyboard layout, so you can see which layout is active at a glance. Pick a color for each layout in the extension preferences.",
-  "shell-version": ["50"],
+  "shell-version": ["50", "51"],
   "url": "https://github.com/ScherbakovAl/panel-layout-color",
   "settings-schema": "org.gnome.shell.extensions.panel-layout-color"
 }
